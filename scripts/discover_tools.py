@@ -4,6 +4,7 @@ import argparse
 import hashlib
 import urllib.error
 import urllib.parse
+from collections.abc import Iterable
 from pathlib import Path
 from typing import Any, Iterator
 
@@ -261,11 +262,14 @@ def refresh_existing_candidates(
     *,
     write: bool,
     max_age_hours: int = 24,
+    reserved_repositories: Iterable[str] = (),
 ) -> tuple[int, int]:
     refreshed = 0
     failed = 0
     reference_time = parse_reference_time(checked_at)
-    for repo_key, path in sorted(candidate_paths_by_repository().items()):
+    candidate_paths = candidate_paths_by_repository()
+    claimed_repositories = set(candidate_paths).union(reserved_repositories)
+    for repo_key, path in sorted(candidate_paths.items()):
         original = load_yaml(path)
         last_checked = original.get("metadata_updated_at")
         if last_checked and max_age_hours:
@@ -282,6 +286,11 @@ def refresh_existing_candidates(
             failed += 1
             print(f"Candidate refresh skipped: {repo_key} | {exc}")
             continue
+        canonical_repo_key = (github_repo_key(repo.get("html_url")) or repo_key).casefold()
+        if canonical_repo_key != repo_key and canonical_repo_key in claimed_repositories:
+            print(f"Candidate refresh skipped: {repo_key} redirects to recorded repository {canonical_repo_key}")
+            continue
+        claimed_repositories.add(canonical_repo_key)
         updated = merge_candidate_metadata(original, repo, checked_at)
         if updated != original:
             refreshed += 1
@@ -337,6 +346,11 @@ def main() -> None:
         parser.error(str(exc))
 
     token = cli_token()
+    tools = load_catalog()
+    known_catalog = {
+        key.casefold() for tool in tools if (key := github_repo_key(tool.get("repository")))
+    }
+    rejected_slugs, rejected_repositories = rejected_candidate_identities()
     refreshed = failed_refreshes = 0
     if not args.skip_refresh_existing:
         refreshed, failed_refreshes = refresh_existing_candidates(
@@ -344,14 +358,10 @@ def main() -> None:
             checked_at,
             write=args.write,
             max_age_hours=args.refresh_max_age_hours,
+            reserved_repositories=known_catalog | rejected_repositories,
         )
 
-    tools = load_catalog()
-    known_catalog = {
-        key.casefold() for tool in tools if (key := github_repo_key(tool.get("repository")))
-    }
     known_candidates = candidate_repository_keys()
-    rejected_slugs, rejected_repositories = rejected_candidate_identities()
     seen_search: set[str] = set()
     output_dir = ROOT / "common" / "candidates"
     if args.write:
@@ -398,17 +408,23 @@ def main() -> None:
                     failed_refreshes += 1
                     print(f"Packagist candidate skipped: {repo_key_value} | {exc}")
                     continue
-                if not repo.get("description") and package.get("description"):
-                    repo["description"] = package["description"]
-                canonical_repo_key = str(repo.get("full_name") or "").casefold()
+                canonical_repo_key = (github_repo_key(repo.get("html_url")) or repo_key).casefold()
+                if canonical_repo_key in known_catalog:
+                    skipped_catalog += 1
+                    continue
+                if canonical_repo_key in known_candidates:
+                    skipped_candidate += 1
+                    continue
                 if canonical_repo_key in rejected_repositories:
                     skipped_rejected += 1
                     continue
+                if not repo.get("description") and package.get("description"):
+                    repo["description"] = package["description"]
                 category = infer_category(repo, category_hint)
                 slug, already_exists = choose_output_slug(repo, output_dir, reserved_slugs)
                 if already_exists:
                     skipped_candidate += 1
-                    known_candidates.add(repo_key)
+                    known_candidates.add(canonical_repo_key)
                     continue
                 candidate = new_candidate(repo, slug, category, checked_at, f"packagist:{query}")
                 package_url = package.get("url")
@@ -423,7 +439,7 @@ def main() -> None:
                 )
                 discovered += 1
                 packagist_discovered += 1
-                known_candidates.add(repo_key)
+                known_candidates.add(canonical_repo_key)
                 if packagist_discovered >= packagist_target:
                     break
             if packagist_discovered >= packagist_target:
