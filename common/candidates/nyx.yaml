@@ -1,0 +1,28 @@
+slug: "nyx"
+name: "nyx"
+category: "Bugs finders"
+artifact_type: "analyzer"
+description: "Multi-language static analysis with cross-file taint tracking. Scan your repo, triage findings in your browser, commit triage state with your code. No cloud, no account."
+website: "https://nyxsec.dev/scanner"
+public_url: "https://nyxsec.dev/scanner"
+website_status: "unknown"
+website_status_code: 0
+website_checked_at: null
+website_error: ""
+repository: "https://github.com/getnyx/nyx"
+packagist: null
+stars: 43
+repo_updated_at: "2026-12-07T09:12:35Z"
+metadata_updated_at: "2026-12-07T13:54:34Z"
+quality_tags:
+  - "php"
+  - "static-analysis"
+source: "github-search"
+notes: "Review category and description before promoting through a normal catalog pull request."
+review_status: "pending"
+review_notes: "Requires editorial relevance, category, and maintenance review."
+discovered_at: "2026-12-07T13:54:34Z"
+last_reviewed_at: null
+last_discovered_at: "2026-12-07T13:54:34Z"
+discovery_queries:
+  - "topic:php topic:static-analysis stars:>20"

@@ -11,9 +11,9 @@ website_checked_at: null
 website_error: ""
 repository: "https://github.com/ShieldCI/laravel"
 packagist: "https://packagist.org/packages/shieldci/laravel"
-stars: 4
-repo_updated_at: "2026-11-15T04:29:11Z"
-metadata_updated_at: "2026-11-16T06:26:10Z"
+stars: 5
+repo_updated_at: "2026-12-06T22:25:47Z"
+metadata_updated_at: "2026-12-07T13:54:34Z"
 quality_tags:
   - "php"
   - "static-analysis"
@@ -23,6 +23,6 @@ review_status: "pending"
 review_notes: "Requires editorial relevance, category, and maintenance review."
 discovered_at: "2026-09-28T01:07:56Z"
 last_reviewed_at: null
-last_discovered_at: "2026-11-16T06:26:10Z"
+last_discovered_at: "2026-12-07T13:54:34Z"
 discovery_queries:
   - "packagist:static analysis"

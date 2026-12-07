@@ -3,8 +3,8 @@ name: "types"
 category: "Bugs finders"
 artifact_type: "analyzer"
 description: "Extended types for PHP aligned with modern static analysis tools to provide better type safety."
-website: "https://github.com/flow-php/types"
-public_url: "https://github.com/flow-php/types"
+website: "https://flow-php.com/documentation/components/libs/types/"
+public_url: "https://flow-php.com/documentation/components/libs/types/"
 website_status: "unknown"
 website_status_code: 0
 website_checked_at: null
@@ -12,15 +12,17 @@ website_error: ""
 repository: "https://github.com/flow-php/types"
 packagist: "https://packagist.org/packages/flow-php/types"
 stars: 2
-repo_updated_at: "2026-11-04T19:40:17Z"
-metadata_updated_at: "2026-11-16T06:26:10Z"
-quality_tags: []
+repo_updated_at: "2026-12-03T21:08:35Z"
+metadata_updated_at: "2026-12-07T13:54:34Z"
+quality_tags:
+  - "php"
+  - "static-analysis"
 source: "packagist-search"
 notes: "Review category and description before promoting through a normal catalog pull request."
 review_status: "pending"
 review_notes: "Requires editorial relevance, category, and maintenance review."
 discovered_at: "2026-08-24T12:27:35Z"
 last_reviewed_at: null
-last_discovered_at: "2026-11-16T06:26:10Z"
+last_discovered_at: "2026-12-07T13:54:34Z"
 discovery_queries:
   - "packagist:static analysis"

@@ -1,0 +1,26 @@
+slug: "phpstan-typo3-dead-code"
+name: "phpstan-typo3-dead-code"
+category: "Bugs finders"
+artifact_type: "analyzer"
+description: "🪦 TYPO3 entry points for shipmonk/dead-code-detector: DI constructors, route targets and TypoScript userFunc."
+website: "https://github.com/konradmichalik/phpstan-typo3-dead-code"
+public_url: "https://github.com/konradmichalik/phpstan-typo3-dead-code"
+website_status: "unknown"
+website_status_code: 0
+website_checked_at: null
+website_error: ""
+repository: "https://github.com/konradmichalik/phpstan-typo3-dead-code"
+packagist: "https://packagist.org/packages/konradmichalik/phpstan-typo3-dead-code"
+stars: 2
+repo_updated_at: "2026-12-07T08:24:12Z"
+metadata_updated_at: "2026-12-07T13:54:34Z"
+quality_tags: []
+source: "packagist-search"
+notes: "Review category and description before promoting through a normal catalog pull request."
+review_status: "pending"
+review_notes: "Requires editorial relevance, category, and maintenance review."
+discovered_at: "2026-12-07T13:54:34Z"
+last_reviewed_at: null
+last_discovered_at: "2026-12-07T13:54:34Z"
+discovery_queries:
+  - "packagist:phpstan extension"

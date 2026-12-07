@@ -1,0 +1,29 @@
+slug: "calvinbaart-vscode-phpstan"
+name: "vscode-phpstan"
+category: "Bugs finders"
+artifact_type: "extension"
+description: "PHPStan extension for VSCode"
+website: "https://marketplace.visualstudio.com/items?itemName=calsmurf2904.vscode-phpstan"
+public_url: "https://marketplace.visualstudio.com/items?itemName=calsmurf2904.vscode-phpstan"
+website_status: "unknown"
+website_status_code: 0
+website_checked_at: null
+website_error: ""
+repository: "https://github.com/calvinbaart/vscode-phpstan"
+packagist: null
+stars: 11
+repo_updated_at: "2022-12-07T17:46:39Z"
+metadata_updated_at: "2026-12-07T13:54:34Z"
+quality_tags:
+  - "php"
+  - "phpstan"
+  - "static-analysis"
+source: "github-search"
+notes: "Review category and description before promoting through a normal catalog pull request."
+review_status: "pending"
+review_notes: "Requires editorial relevance, category, and maintenance review."
+discovered_at: "2026-12-07T13:54:34Z"
+last_reviewed_at: null
+last_discovered_at: "2026-12-07T13:54:34Z"
+discovery_queries:
+  - "PHPStan extension stars:>10"

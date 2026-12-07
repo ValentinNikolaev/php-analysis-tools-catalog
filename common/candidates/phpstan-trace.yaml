@@ -1,0 +1,26 @@
+slug: "phpstan-trace"
+name: "phpstan-trace"
+category: "Bugs finders"
+artifact_type: "analyzer"
+description: "Cross-method and cross-file tracing core for PHPStan"
+website: "https://github.com/orisai/phpstan-trace"
+public_url: "https://github.com/orisai/phpstan-trace"
+website_status: "unknown"
+website_status_code: 0
+website_checked_at: null
+website_error: ""
+repository: "https://github.com/orisai/phpstan-trace"
+packagist: "https://packagist.org/packages/orisai/phpstan-trace"
+stars: 0
+repo_updated_at: "2026-12-06T23:00:17Z"
+metadata_updated_at: "2026-12-07T13:54:34Z"
+quality_tags: []
+source: "packagist-search"
+notes: "Review category and description before promoting through a normal catalog pull request."
+review_status: "pending"
+review_notes: "Requires editorial relevance, category, and maintenance review."
+discovered_at: "2026-12-07T13:54:34Z"
+last_reviewed_at: null
+last_discovered_at: "2026-12-07T13:54:34Z"
+discovery_queries:
+  - "packagist:phpstan extension"

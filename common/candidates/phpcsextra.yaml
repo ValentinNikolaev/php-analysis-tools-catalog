@@ -12,15 +12,17 @@ website_error: ""
 repository: "https://github.com/PHPCSStandards/PHPCSExtra"
 packagist: null
 stars: 104
-repo_updated_at: "2026-11-06T18:21:54Z"
-metadata_updated_at: "2026-11-16T06:26:10Z"
-quality_tags: []
+repo_updated_at: "2026-12-06T04:08:56Z"
+metadata_updated_at: "2026-12-07T13:54:34Z"
+quality_tags:
+  - "php"
+  - "static-analysis"
 source: "github-search"
 notes: "Review category and description before promoting through a normal catalog pull request."
 review_status: "pending"
 review_notes: "Requires editorial relevance, category, and maintenance review."
 discovered_at: "2026-08-15T18:42:30Z"
 last_reviewed_at: null
-last_discovered_at: "2026-11-16T06:26:10Z"
+last_discovered_at: "2026-12-07T13:54:34Z"
 discovery_queries:
   - "PHPCS coding standard stars:>10"

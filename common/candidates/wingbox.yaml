@@ -1,0 +1,28 @@
+slug: "wingbox"
+name: "wingbox"
+category: "Architecture rules"
+artifact_type: "analyzer"
+description: "Give your coding agent a map of your codebase: 2-4x cheaper, no missed files. Local code graph with blast radius, find usages and architecture layers for Claude Code, Codex, Gemini CLI, Cursor and GitHub Copilot, plus an MCP server. Python, TypeScript, Rust, C, C++, C#, Java, Go, Ruby, PHP, Dart. No model, nothing leaves your machine."
+website: "https://wingbox.dev"
+public_url: "https://wingbox.dev"
+website_status: "unknown"
+website_status_code: 0
+website_checked_at: null
+website_error: ""
+repository: "https://github.com/aileron-tech/wingbox"
+packagist: null
+stars: 27
+repo_updated_at: "2026-12-04T09:22:30Z"
+metadata_updated_at: "2026-12-07T13:54:34Z"
+quality_tags:
+  - "php"
+  - "static-analysis"
+source: "github-search"
+notes: "Review category and description before promoting through a normal catalog pull request."
+review_status: "pending"
+review_notes: "Requires editorial relevance, category, and maintenance review."
+discovered_at: "2026-12-07T13:54:34Z"
+last_reviewed_at: null
+last_discovered_at: "2026-12-07T13:54:34Z"
+discovery_queries:
+  - "topic:php topic:static-analysis stars:>20"

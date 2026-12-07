@@ -12,8 +12,8 @@ website_error: ""
 repository: "https://github.com/phan/demo"
 packagist: null
 stars: 23
-repo_updated_at: "2026-11-01T15:45:54Z"
-metadata_updated_at: "2026-11-16T06:26:10Z"
+repo_updated_at: "2026-12-07T04:11:20Z"
+metadata_updated_at: "2026-12-07T13:54:34Z"
 quality_tags:
   - "php"
   - "static-analysis"
@@ -23,6 +23,6 @@ review_status: "pending"
 review_notes: "Requires editorial relevance, category, and maintenance review."
 discovered_at: "2026-08-13T18:35:00Z"
 last_reviewed_at: null
-last_discovered_at: "2026-11-16T06:26:10Z"
+last_discovered_at: "2026-12-07T13:54:34Z"
 discovery_queries:
   - "topic:php topic:static-analysis stars:>20"
