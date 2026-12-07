@@ -1,11 +1,12 @@
 # Reviewed discovery results that should not return to the active candidate
 # queue unless their scope or maintenance status materially changes.
-reviewed_at: "2026-08-08"
+reviewed_at: "2026-12-07"
 rejections:
   - {"slug":"captainhook","name":"CaptainHook","repository":"https://github.com/captainhook-git/captainhook","reason":"Git hook manager that orchestrates commands; it is not itself a PHP analyzer, ruleset, fixer, or analysis library.","rejected_at":"2026-08-08","reconsider_after":null}
   - {"slug":"drift","name":"Drift","repository":"https://github.com/dadbodgeoff/drift","reason":"Language-agnostic AI codebase intelligence product without a documented, PHP-specific static-analysis capability suitable for this catalog.","rejected_at":"2026-08-08","reconsider_after":"2027-02-08"}
   - {"slug":"exakat","name":"Exakat","repository":"https://github.com/exakat/exakat","reason":"Exact repository overlap with the existing historical Exakat catalog entry; successor projects should be proposed under their own repository.","rejected_at":"2026-08-08","reconsider_after":null}
   - {"slug":"mondrian","name":"Mondrian","repository":"https://github.com/Trismegiste/Mondrian","reason":"Legacy graph-based analyzer without sufficient current maintenance evidence for promotion.","rejected_at":"2026-08-08","reconsider_after":null}
+  - {"slug":"phalcon4to5-rector","name":"phalcon4to5-rector","repository":"https://github.com/xuwenxiong/phalcon4to5-rector","reason":"Packagist marks xuwenxiong/phalcon4to5-rector as abandoned and points to xuwenxiong/rector-phalcon. The old GitHub URL redirects to the repository already in the candidate queue.","rejected_at":"2026-12-07","reconsider_after":null}
   - {"slug":"php-static-analysis-tools","name":"php-static-analysis-tools","repository":"https://github.com/exakat/php-static-analysis-tools","reason":"It is another catalog of tools rather than an analyzer or analysis component.","rejected_at":"2026-08-08","reconsider_after":null}
   - {"slug":"phpvulhunter","name":"phpvulhunter","repository":"https://github.com/OneSourceCat/phpvulhunter","reason":"Research vulnerability scanner without sufficient current maintenance and release evidence.","rejected_at":"2026-08-08","reconsider_after":null}
   - {"slug":"qodana","name":"Qodana","repository":"https://github.com/JetBrains/Qodana","reason":"Documentation repository for a product already represented by the canonical Qodana for PHP catalog entry.","rejected_at":"2026-08-08","reconsider_after":null}

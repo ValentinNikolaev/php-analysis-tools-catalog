@@ -39,7 +39,8 @@ class DiscoveryFailureTests(unittest.TestCase):
         *,
         package_repositories: list[str] | None = None,
         arguments: tuple[str, ...] = (),
-        existing_candidate: str | None = None,
+        existing_candidates: dict[str, str] | None = None,
+        catalog_repositories: tuple[str, ...] = (),
     ) -> DiscoveryResult:
         packages = [
             {"name": key, "repository": f"https://github.com/{key}", "url": f"https://packagist.org/packages/{key}"}
@@ -61,14 +62,18 @@ class DiscoveryFailureTests(unittest.TestCase):
             root = Path(directory)
             (root / "common").mkdir()
             candidate_dir = root / "common" / "candidates"
-            if existing_candidate is not None:
+            if existing_candidates:
                 candidate_dir.mkdir()
-                (candidate_dir / "existing.yaml").write_text(existing_candidate, encoding="utf-8")
+                for filename, contents in existing_candidates.items():
+                    (candidate_dir / filename).write_text(contents, encoding="utf-8")
             with (
                 patch.object(discover_tools, "ROOT", root),
                 patch.object(discover_tools, "PACKAGIST_QUERIES", [("static analysis", "Bugs finders")]),
                 patch.object(discover_tools, "SEARCH_QUERIES", [("PHP analyzer", "Bugs finders")]),
-                patch("discover_tools.load_catalog", return_value=[]),
+                patch(
+                    "discover_tools.load_catalog",
+                    return_value=[{"repository": f"https://github.com/{key}"} for key in catalog_repositories],
+                ),
                 patch("discover_tools.cli_token", return_value=None),
                 patch("discover_tools.search_packagist", return_value=iter(packages)),
                 patch("discover_tools.search_repositories", return_value=iter([])),
@@ -77,7 +82,7 @@ class DiscoveryFailureTests(unittest.TestCase):
                 redirect_stderr(stderr),
             ):
                 args = ["--limit", "20", "--packagist-limit", "20", "--as-of", "2026-09-03"]
-                if existing_candidate is None:
+                if not existing_candidates:
                     args.append("--skip-refresh-existing")
                 else:
                     args.extend(["--refresh-max-age-hours", "0"])
@@ -175,13 +180,68 @@ class DiscoveryFailureTests(unittest.TestCase):
         result = self.run_discovery(
             {"example/existing": self.http_error(404)},
             package_repositories=[],
-            existing_candidate=existing,
+            existing_candidates={"existing.yaml": existing},
             arguments=("--max-refresh-failures", "0", "--write"),
         )
         self.assertNotEqual(result.code, 0, result.stderr)
         self.assertIn("provider_failures=1", result.stdout)
         self.assertIn("unavailable_repositories=0", result.stdout)
         self.assertEqual(result.files, {"existing.yaml": existing})
+
+    def test_candidate_refresh_preserves_review_record_when_redirect_target_is_queued(self) -> None:
+        alias = (
+            "slug: old\n"
+            "repository: https://github.com/example/old\n"
+            "review_status: needs-info\n"
+            "review_notes: Keep this editorial decision.\n"
+        )
+        current = "slug: current\nrepository: https://github.com/example/current\n"
+        repo = {"name": "current", "full_name": "example/current", "html_url": "https://github.com/example/current"}
+        result = self.run_discovery(
+            {"example/old": repo, "example/current": repo},
+            existing_candidates={"old.yaml": alias, "current.yaml": current},
+            package_repositories=[],
+            arguments=("--write",),
+        )
+        self.assertEqual(result.code, 0, result.stderr)
+        self.assertEqual(result.files["old.yaml"], alias)
+        self.assertIn('metadata_updated_at: "2026-09-03T00:00:00Z"', result.files["current.yaml"])
+
+    def test_candidate_refresh_preserves_review_record_when_redirect_target_is_published(self) -> None:
+        alias = "slug: old\nrepository: https://github.com/example/old\n"
+        repo = {"name": "current", "full_name": "example/current", "html_url": "https://github.com/example/current"}
+        result = self.run_discovery(
+            {"example/old": repo},
+            existing_candidates={"old.yaml": alias},
+            catalog_repositories=("example/current",),
+            package_repositories=[],
+            arguments=("--write",),
+        )
+        self.assertEqual(result.code, 0, result.stderr)
+        self.assertEqual(result.files, {"old.yaml": alias})
+
+    def test_packagist_discovery_counts_redirected_repositories_once(self) -> None:
+        repo = {"name": "current", "full_name": "example/current", "html_url": "https://github.com/example/current"}
+        for arguments in ((), ("--write",)):
+            with self.subTest(arguments=arguments):
+                result = self.run_discovery(
+                    {"example/old": repo, "example/current": repo, "example/another-old": repo},
+                    arguments=arguments,
+                )
+                self.assertEqual(result.code, 0, result.stderr)
+                self.assertIn("new=1, packagist_new=1", result.stdout)
+                self.assertEqual(set(result.files), {"current.yaml"} if arguments else set())
+
+    def test_packagist_discovery_excludes_redirects_to_published_repositories(self) -> None:
+        repo = {"name": "current", "full_name": "example/current", "html_url": "https://github.com/example/current"}
+        result = self.run_discovery(
+            {"example/old": repo},
+            catalog_repositories=("example/current",),
+            arguments=("--write",),
+        )
+        self.assertEqual(result.code, 0, result.stderr)
+        self.assertIn("new=0, packagist_new=0", result.stdout)
+        self.assertEqual(result.files, {})
 
 
 if __name__ == "__main__":
