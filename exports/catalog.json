@@ -1,9 +1,9 @@
 {
-  "as_of": "2026-12-07T13:54:34Z",
+  "as_of": "2026-12-08T01:58:14Z",
   "attribution": "PHP Analysis Tools Catalog by Valentin Nikolaev and contributors",
   "data_license": "https://creativecommons.org/licenses/by/4.0/",
   "schema_version": 1,
-  "source_commit": "588e194cec8338009b53bb8f37354a018cca2e5e",
+  "source_commit": "9d0411dad6bf438e02c33f6a299ed719529d15f0",
   "source_repository": "https://github.com/ValentinNikolaev/php-analysis-tools-catalog",
   "tool_count": 111,
   "tools": [

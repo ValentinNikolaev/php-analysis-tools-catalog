@@ -1,0 +1,26 @@
+slug: "makefile"
+name: "makefile"
+category: "Coding standards"
+artifact_type: "analyzer"
+description: "A collection of reusable Makefiles for project development."
+website: "https://github.com/team-mate-pro/makefile"
+public_url: "https://github.com/team-mate-pro/makefile"
+website_status: "unknown"
+website_status_code: 0
+website_checked_at: null
+website_error: ""
+repository: "https://github.com/team-mate-pro/makefile"
+packagist: "https://packagist.org/packages/team-mate-pro/make"
+stars: 0
+repo_updated_at: "2025-11-06T11:08:30Z"
+metadata_updated_at: "2026-12-08T01:58:14Z"
+quality_tags: []
+source: "packagist-search"
+notes: "Review category and description before promoting through a normal catalog pull request."
+review_status: "pending"
+review_notes: "Requires editorial relevance, category, and maintenance review."
+discovered_at: "2026-12-08T01:58:14Z"
+last_reviewed_at: null
+last_discovered_at: "2026-12-08T01:58:14Z"
+discovery_queries:
+  - "packagist:phpcs standard"

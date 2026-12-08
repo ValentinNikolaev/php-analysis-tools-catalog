@@ -1,0 +1,26 @@
+slug: "laravel-artican"
+name: "laravel-artican"
+category: "Bugs finders"
+artifact_type: "analyzer"
+description: "Finds broken routes, missing views, and database mismatches in your Laravel app before you deploy. One artisan command, 50+ checks."
+website: "https://github.com/sajjadhossainshohag/laravel-artican"
+public_url: "https://github.com/sajjadhossainshohag/laravel-artican"
+website_status: "unknown"
+website_status_code: 0
+website_checked_at: null
+website_error: ""
+repository: "https://github.com/sajjadhossainshohag/laravel-artican"
+packagist: "https://packagist.org/packages/sajjadhossainshohag/laravel-artican"
+stars: 16
+repo_updated_at: "2026-10-12T12:02:48Z"
+metadata_updated_at: "2026-12-08T01:58:14Z"
+quality_tags: []
+source: "packagist-search"
+notes: "Review category and description before promoting through a normal catalog pull request."
+review_status: "pending"
+review_notes: "Requires editorial relevance, category, and maintenance review."
+discovered_at: "2026-12-08T01:58:14Z"
+last_reviewed_at: null
+last_discovered_at: "2026-12-08T01:58:14Z"
+discovery_queries:
+  - "packagist:static analysis"
