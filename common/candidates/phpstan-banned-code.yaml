@@ -13,8 +13,8 @@ packagist: null
 latest_version: ""
 latest_version_released_at: null
 stars: 301
-repo_updated_at: "2026-11-30T04:03:03Z"
-metadata_updated_at: "2026-12-07T13:54:34Z"
+repo_updated_at: "2026-12-08T04:02:05Z"
+metadata_updated_at: "2026-12-08T18:21:09Z"
 quality_tags:
   - "php"
 source: "github-search"
@@ -24,4 +24,4 @@ discovered_at: "2026-08-06"
 last_reviewed_at: "2026-08-08"
 reconsider_after: null
 notes: "Kept as the only actionable discovery candidate after the 2026-08-08 queue review."
-last_discovered_at: "2026-12-07T13:54:34Z"
+last_discovered_at: "2026-12-08T18:21:09Z"

@@ -1,0 +1,26 @@
+slug: "ibexa-dev-tools"
+name: "ibexa-dev-tools"
+category: "Fixers"
+artifact_type: "fixer"
+description: "Shared quality tooling of the Masilia Ibexa packages: PHPStan configuration and rules, PHP CS Fixer and Rector presets"
+website: "https://github.com/MasiliaLabs/ibexa-dev-tools"
+public_url: "https://github.com/MasiliaLabs/ibexa-dev-tools"
+website_status: "unknown"
+website_status_code: 0
+website_checked_at: null
+website_error: ""
+repository: "https://github.com/MasiliaLabs/ibexa-dev-tools"
+packagist: "https://packagist.org/packages/masilia/ibexa-dev-tools"
+stars: 0
+repo_updated_at: "2026-12-06T22:55:04Z"
+metadata_updated_at: "2026-12-08T18:21:09Z"
+quality_tags: []
+source: "packagist-search"
+notes: "Review category and description before promoting through a normal catalog pull request."
+review_status: "pending"
+review_notes: "Requires editorial relevance, category, and maintenance review."
+discovered_at: "2026-12-08T18:21:09Z"
+last_reviewed_at: null
+last_discovered_at: "2026-12-08T18:21:09Z"
+discovery_queries:
+  - "packagist:rector rules"

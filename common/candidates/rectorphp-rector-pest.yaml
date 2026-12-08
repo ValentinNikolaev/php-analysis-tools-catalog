@@ -1,0 +1,26 @@
+slug: "rectorphp-rector-pest"
+name: "rector-pest"
+category: "Fixers"
+artifact_type: "fixer"
+description: "Rector upgrade rules for Pest"
+website: "https://github.com/rectorphp/rector-pest"
+public_url: "https://github.com/rectorphp/rector-pest"
+website_status: "unknown"
+website_status_code: 0
+website_checked_at: null
+website_error: ""
+repository: "https://github.com/rectorphp/rector-pest"
+packagist: "https://packagist.org/packages/rector/rector-pest"
+stars: 0
+repo_updated_at: "2026-12-07T14:02:12Z"
+metadata_updated_at: "2026-12-08T18:21:09Z"
+quality_tags: []
+source: "packagist-search"
+notes: "Review category and description before promoting through a normal catalog pull request."
+review_status: "pending"
+review_notes: "Requires editorial relevance, category, and maintenance review."
+discovered_at: "2026-12-08T18:21:09Z"
+last_reviewed_at: null
+last_discovered_at: "2026-12-08T18:21:09Z"
+discovery_queries:
+  - "packagist:rector rules"

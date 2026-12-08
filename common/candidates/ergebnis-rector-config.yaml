@@ -1,0 +1,27 @@
+slug: "ergebnis-rector-config"
+name: "rector-config"
+category: "Fixers"
+artifact_type: "fixer"
+description: "👓 Provides a composer package with a configuration factory and rule sets for rector/rector."
+website: "https://github.com/ergebnis/rector-config"
+public_url: "https://github.com/ergebnis/rector-config"
+website_status: "unknown"
+website_status_code: 0
+website_checked_at: null
+website_error: ""
+repository: "https://github.com/ergebnis/rector-config"
+packagist: "https://packagist.org/packages/ergebnis/rector-config"
+stars: 1
+repo_updated_at: "2026-12-08T11:59:34Z"
+metadata_updated_at: "2026-12-08T18:21:09Z"
+quality_tags:
+  - "rector"
+source: "packagist-search"
+notes: "Review category and description before promoting through a normal catalog pull request."
+review_status: "pending"
+review_notes: "Requires editorial relevance, category, and maintenance review."
+discovered_at: "2026-12-08T18:21:09Z"
+last_reviewed_at: null
+last_discovered_at: "2026-12-08T18:21:09Z"
+discovery_queries:
+  - "packagist:rector rules"
