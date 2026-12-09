@@ -1,0 +1,28 @@
+slug: "nimbus-rector"
+name: "nimbus-rector"
+category: "Fixers"
+artifact_type: "fixer"
+description: "Rector rules that rewrite the mechanical parts of a Laravel application for Nimbus."
+website: "https://pamphp.com/basics/routing/"
+public_url: "https://pamphp.com/basics/routing/"
+website_status: "unknown"
+website_status_code: 0
+website_checked_at: null
+website_error: ""
+repository: "https://github.com/push-in/nimbus-rector"
+packagist: "https://packagist.org/packages/pushinbr/nimbus-rector"
+stars: 0
+repo_updated_at: "2026-12-08T16:26:09Z"
+metadata_updated_at: "2026-12-09T11:17:34Z"
+quality_tags:
+  - "php"
+  - "rector"
+source: "packagist-search"
+notes: "Review category and description before promoting through a normal catalog pull request."
+review_status: "pending"
+review_notes: "Requires editorial relevance, category, and maintenance review."
+discovered_at: "2026-12-09T11:17:34Z"
+last_reviewed_at: null
+last_discovered_at: "2026-12-09T11:17:34Z"
+discovery_queries:
+  - "packagist:rector rules"
