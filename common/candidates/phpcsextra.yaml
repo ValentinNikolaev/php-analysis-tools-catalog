@@ -13,7 +13,7 @@ repository: "https://github.com/PHPCSStandards/PHPCSExtra"
 packagist: null
 stars: 104
 repo_updated_at: "2026-12-06T04:08:56Z"
-metadata_updated_at: "2026-12-08T18:21:09Z"
+metadata_updated_at: "2026-12-10T02:58:45Z"
 quality_tags:
   - "php"
   - "static-analysis"
@@ -23,6 +23,6 @@ review_status: "pending"
 review_notes: "Requires editorial relevance, category, and maintenance review."
 discovered_at: "2026-08-15T18:42:30Z"
 last_reviewed_at: null
-last_discovered_at: "2026-12-08T18:21:09Z"
+last_discovered_at: "2026-12-10T02:58:45Z"
 discovery_queries:
   - "PHPCS coding standard stars:>10"

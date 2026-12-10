@@ -13,7 +13,7 @@ repository: "https://github.com/dg/dresscode"
 packagist: "https://packagist.org/packages/dresscode/dresscode"
 stars: 24
 repo_updated_at: "2026-12-03T03:35:31Z"
-metadata_updated_at: "2026-12-08T18:21:09Z"
+metadata_updated_at: "2026-12-10T02:58:45Z"
 quality_tags:
   - "linter"
   - "php"
@@ -25,6 +25,6 @@ review_status: "pending"
 review_notes: "Requires editorial relevance, category, and maintenance review."
 discovered_at: "2026-10-28T00:45:19Z"
 last_reviewed_at: null
-last_discovered_at: "2026-12-08T18:21:09Z"
+last_discovered_at: "2026-12-10T02:58:45Z"
 discovery_queries:
   - "packagist:phpcs standard"
