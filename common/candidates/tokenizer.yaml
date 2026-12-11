@@ -13,7 +13,7 @@ repository: "https://github.com/spiral/tokenizer"
 packagist: "https://packagist.org/packages/spiral/tokenizer"
 stars: 18
 repo_updated_at: "2026-11-30T09:22:30Z"
-metadata_updated_at: "2026-12-10T02:58:45Z"
+metadata_updated_at: "2026-12-11T15:01:56Z"
 quality_tags:
   - "static-analysis"
 source: "packagist-search"
@@ -22,6 +22,6 @@ review_status: "pending"
 review_notes: "Requires editorial relevance, category, and maintenance review."
 discovered_at: "2026-08-21T18:26:53Z"
 last_reviewed_at: null
-last_discovered_at: "2026-12-10T02:58:45Z"
+last_discovered_at: "2026-12-11T15:01:56Z"
 discovery_queries:
   - "packagist:static analysis"

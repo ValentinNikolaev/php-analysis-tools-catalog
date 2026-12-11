@@ -12,8 +12,8 @@ website_error: ""
 repository: "https://github.com/phpstan/phpstan-phpunit"
 packagist: "https://packagist.org/packages/phpstan/phpstan-phpunit"
 stars: 547
-repo_updated_at: "2026-12-09T16:21:42Z"
-metadata_updated_at: "2026-12-10T02:58:45Z"
+repo_updated_at: "2026-12-11T09:29:36Z"
+metadata_updated_at: "2026-12-11T15:01:56Z"
 quality_tags:
   - "php"
   - "phpstan"
@@ -24,6 +24,6 @@ review_status: "pending"
 review_notes: "Requires editorial relevance, category, and maintenance review."
 discovered_at: "2026-08-08T00:00:00Z"
 last_reviewed_at: null
-last_discovered_at: "2026-12-10T02:58:45Z"
+last_discovered_at: "2026-12-11T15:01:56Z"
 discovery_queries:
   - "packagist:phpstan extension"

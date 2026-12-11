@@ -11,9 +11,9 @@ website_checked_at: null
 website_error: ""
 repository: "https://github.com/jorgsowa/mir"
 packagist: null
-stars: 21
+stars: 22
 repo_updated_at: "2026-12-04T19:08:23Z"
-metadata_updated_at: "2026-12-10T02:58:45Z"
+metadata_updated_at: "2026-12-11T15:01:56Z"
 quality_tags: []
 source: "github-search"
 notes: "Review category and description before promoting through a normal catalog pull request."
@@ -21,6 +21,6 @@ review_status: "pending"
 review_notes: "Requires editorial relevance, category, and maintenance review."
 discovered_at: "2026-12-07T13:54:34Z"
 last_reviewed_at: null
-last_discovered_at: "2026-12-10T02:58:45Z"
+last_discovered_at: "2026-12-11T15:01:56Z"
 discovery_queries:
   - "PHP static analyzer stars:>20"
