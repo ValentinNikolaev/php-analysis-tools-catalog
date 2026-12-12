@@ -13,7 +13,7 @@ repository: "https://github.com/push-in/nimbus-rector"
 packagist: "https://packagist.org/packages/pushinbr/nimbus-rector"
 stars: 0
 repo_updated_at: "2026-12-08T16:26:09Z"
-metadata_updated_at: "2026-12-10T22:38:35Z"
+metadata_updated_at: "2026-12-12T09:31:43Z"
 quality_tags:
   - "php"
   - "rector"
@@ -23,6 +23,6 @@ review_status: "pending"
 review_notes: "Requires editorial relevance, category, and maintenance review."
 discovered_at: "2026-12-09T11:17:34Z"
 last_reviewed_at: null
-last_discovered_at: "2026-12-10T22:38:35Z"
+last_discovered_at: "2026-12-12T09:31:43Z"
 discovery_queries:
   - "packagist:rector rules"
