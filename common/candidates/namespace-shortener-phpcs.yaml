@@ -1,0 +1,26 @@
+slug: "namespace-shortener-phpcs"
+name: "namespace-shortener-phpcs"
+category: "Coding standards"
+artifact_type: "ruleset"
+description: "PHP_CodeSniffer standard that imports configured namespace roots and rewrites every usage to go through them"
+website: "https://github.com/dpi/namespace-shortener-phpcs"
+public_url: "https://github.com/dpi/namespace-shortener-phpcs"
+website_status: "unknown"
+website_status_code: 0
+website_checked_at: null
+website_error: ""
+repository: "https://github.com/dpi/namespace-shortener-phpcs"
+packagist: "https://packagist.org/packages/dpi/namespace-shortener-phpcs"
+stars: 0
+repo_updated_at: "2026-11-08T13:38:31Z"
+metadata_updated_at: "2026-12-13T21:31:08Z"
+quality_tags: []
+source: "packagist-search"
+notes: "Review category and description before promoting through a normal catalog pull request."
+review_status: "pending"
+review_notes: "Requires editorial relevance, category, and maintenance review."
+discovered_at: "2026-12-13T21:31:08Z"
+last_reviewed_at: null
+last_discovered_at: "2026-12-13T21:31:08Z"
+discovery_queries:
+  - "packagist:phpcs standard"
