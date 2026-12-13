@@ -12,8 +12,8 @@ website_error: ""
 repository: "https://github.com/cruciblephp/crucible"
 packagist: "https://packagist.org/packages/cruciblephp/crucible"
 stars: 4
-repo_updated_at: "2026-12-06T12:29:33Z"
-metadata_updated_at: "2026-12-11T15:01:56Z"
+repo_updated_at: "2026-12-12T15:23:11Z"
+metadata_updated_at: "2026-12-13T04:23:25Z"
 quality_tags:
   - "php"
   - "phpstan"
@@ -23,6 +23,6 @@ review_status: "pending"
 review_notes: "Requires editorial relevance, category, and maintenance review."
 discovered_at: "2026-10-08T06:45:53Z"
 last_reviewed_at: null
-last_discovered_at: "2026-12-11T15:01:56Z"
+last_discovered_at: "2026-12-13T04:23:25Z"
 discovery_queries:
   - "packagist:phpstan extension"
