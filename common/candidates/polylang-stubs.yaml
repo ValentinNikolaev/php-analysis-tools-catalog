@@ -12,8 +12,8 @@ website_error: ""
 repository: "https://github.com/polylang/polylang-stubs"
 packagist: "https://packagist.org/packages/wpsyntex/polylang-stubs"
 stars: 6
-repo_updated_at: "2026-12-10T12:16:13Z"
-metadata_updated_at: "2026-12-13T04:23:25Z"
+repo_updated_at: "2026-12-16T16:45:18Z"
+metadata_updated_at: "2026-12-16T21:02:24Z"
 quality_tags: []
 source: "packagist-search"
 notes: "Review category and description before promoting through a normal catalog pull request."
@@ -21,6 +21,6 @@ review_status: "pending"
 review_notes: "Requires editorial relevance, category, and maintenance review."
 discovered_at: "2026-09-08T18:31:02Z"
 last_reviewed_at: null
-last_discovered_at: "2026-12-13T04:23:25Z"
+last_discovered_at: "2026-12-16T21:02:24Z"
 discovery_queries:
   - "packagist:static analysis"

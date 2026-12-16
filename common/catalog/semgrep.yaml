@@ -16,21 +16,21 @@ website: "https://semgrep.dev"
 public_url: "https://semgrep.dev"
 website_status: "available"
 website_status_code: 200
-website_checked_at: "2026-12-13T04:23:27Z"
+website_checked_at: "2026-12-16T21:02:26Z"
 website_error: ""
 repository: "https://github.com/semgrep/semgrep"
 latest_release_name: "Release v1.189.0"
 latest_release_tag: "v1.189.0"
 latest_release_url: "https://github.com/semgrep/semgrep/releases/tag/v1.189.0"
 latest_release_published_at: "2026-12-09T21:10:09Z"
-latest_release_checked_at: "2026-12-13T04:23:27Z"
+latest_release_checked_at: "2026-12-16T21:02:26Z"
 packagist: null
 latest_version: ""
 latest_version_released_at: null
-packagist_checked_at: "2026-12-13T04:23:27Z"
-stars: 18317
-repo_updated_at: "2026-12-11T00:02:31Z"
-metadata_updated_at: "2026-12-13T04:23:27Z"
+packagist_checked_at: "2026-12-16T21:02:26Z"
+stars: 18361
+repo_updated_at: "2026-12-16T19:20:23Z"
+metadata_updated_at: "2026-12-16T21:02:26Z"
 quality_tags:
   - "static-analysis"
 source: "https://github.com/semgrep/semgrep"
