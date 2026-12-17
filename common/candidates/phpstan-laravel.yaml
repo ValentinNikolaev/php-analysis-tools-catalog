@@ -12,8 +12,8 @@ website_error: ""
 repository: "https://github.com/calebdw/phpstan-laravel"
 packagist: "https://packagist.org/packages/calebdw/phpstan-laravel"
 stars: 38
-repo_updated_at: "2026-12-16T15:00:05Z"
-metadata_updated_at: "2026-12-16T21:02:24Z"
+repo_updated_at: "2026-12-17T19:45:26Z"
+metadata_updated_at: "2026-12-17T22:02:32Z"
 quality_tags:
   - "phpstan"
   - "static-analysis"
@@ -23,6 +23,6 @@ review_status: "pending"
 review_notes: "Requires editorial relevance, category, and maintenance review."
 discovered_at: "2026-08-24T18:27:08Z"
 last_reviewed_at: null
-last_discovered_at: "2026-12-16T21:02:24Z"
+last_discovered_at: "2026-12-17T22:02:32Z"
 discovery_queries:
   - "packagist:phpstan extension"

@@ -17,21 +17,21 @@ website: "https://scanaislop.com"
 public_url: "https://scanaislop.com"
 website_status: "available"
 website_status_code: 200
-website_checked_at: "2026-12-16T21:02:26Z"
+website_checked_at: "2026-12-17T22:02:32Z"
 website_error: ""
 repository: "https://github.com/scanaislop/aislop"
 latest_release_name: "aislop 0.24.3"
 latest_release_tag: "v0.24.3"
 latest_release_url: "https://github.com/scanaislop/aislop/releases/tag/v0.24.3"
 latest_release_published_at: "2026-12-16T15:35:51Z"
-latest_release_checked_at: "2026-12-16T21:02:26Z"
+latest_release_checked_at: "2026-12-17T22:02:32Z"
 packagist: null
 latest_version: ""
 latest_version_released_at: null
-packagist_checked_at: "2026-12-16T21:02:26Z"
-stars: 822
+packagist_checked_at: "2026-12-17T22:02:32Z"
+stars: 827
 repo_updated_at: "2026-12-16T18:10:39Z"
-metadata_updated_at: "2026-12-16T21:02:26Z"
+metadata_updated_at: "2026-12-17T22:02:32Z"
 quality_tags:
   - "code-quality"
   - "php"
