@@ -1,0 +1,26 @@
+slug: "plugin-rector"
+name: "plugin-rector"
+category: "Fixers"
+artifact_type: "fixer"
+description: "Custom Rector rules you can add on their own, a strict Rector preset, and a composer rector command running them"
+website: "https://github.com/bluenostrum/plugin-rector"
+public_url: "https://github.com/bluenostrum/plugin-rector"
+website_status: "unknown"
+website_status_code: 0
+website_checked_at: null
+website_error: ""
+repository: "https://github.com/bluenostrum/plugin-rector"
+packagist: "https://packagist.org/packages/bluenostrum/plugin-rector"
+stars: 0
+repo_updated_at: "2026-12-17T12:26:41Z"
+metadata_updated_at: "2026-12-17T12:59:54Z"
+quality_tags: []
+source: "packagist-search"
+notes: "Review category and description before promoting through a normal catalog pull request."
+review_status: "pending"
+review_notes: "Requires editorial relevance, category, and maintenance review."
+discovered_at: "2026-12-17T12:59:54Z"
+last_reviewed_at: null
+last_discovered_at: "2026-12-17T12:59:54Z"
+discovery_queries:
+  - "packagist:rector rules"
