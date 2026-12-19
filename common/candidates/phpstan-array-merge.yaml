@@ -1,0 +1,29 @@
+slug: "phpstan-array-merge"
+name: "phpstan-array-merge"
+category: "Bugs finders"
+artifact_type: "extension"
+description: "PHPStan extension providing an array-merge PHPDoc type for generic array_merge() return types."
+website: "https://github.com/jbboehr/phpstan-array-merge"
+public_url: "https://github.com/jbboehr/phpstan-array-merge"
+website_status: "unknown"
+website_status_code: 0
+website_checked_at: null
+website_error: ""
+repository: "https://github.com/jbboehr/phpstan-array-merge"
+packagist: "https://packagist.org/packages/jbboehr/phpstan-array-merge"
+stars: 0
+repo_updated_at: "2026-09-06T14:42:26Z"
+metadata_updated_at: "2026-12-19T12:01:15Z"
+quality_tags:
+  - "php"
+  - "phpstan"
+  - "static-analysis"
+source: "packagist-search"
+notes: "Review category and description before promoting through a normal catalog pull request."
+review_status: "pending"
+review_notes: "Requires editorial relevance, category, and maintenance review."
+discovered_at: "2026-12-19T12:01:15Z"
+last_reviewed_at: null
+last_discovered_at: "2026-12-19T12:01:15Z"
+discovery_queries:
+  - "packagist:phpstan extension"
