@@ -23,14 +23,14 @@ latest_release_name: "Release v1.190.0"
 latest_release_tag: "v1.190.0"
 latest_release_url: "https://github.com/semgrep/semgrep/releases/tag/v1.190.0"
 latest_release_published_at: "2026-12-17T19:23:53Z"
-latest_release_checked_at: "2026-12-17T22:02:32Z"
+latest_release_checked_at: "2026-12-19T05:08:49Z"
 packagist: null
 latest_version: ""
 latest_version_released_at: null
 packagist_checked_at: "2026-12-18T21:57:26Z"
-stars: 18376
-repo_updated_at: "2026-12-17T19:22:47Z"
-metadata_updated_at: "2026-12-17T22:02:32Z"
+stars: 18384
+repo_updated_at: "2026-12-18T00:01:38Z"
+metadata_updated_at: "2026-12-19T05:08:49Z"
 quality_tags:
   - "static-analysis"
 source: "https://github.com/semgrep/semgrep"

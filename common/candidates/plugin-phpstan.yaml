@@ -1,0 +1,26 @@
+slug: "plugin-phpstan"
+name: "plugin-phpstan"
+category: "Bugs finders"
+artifact_type: "ruleset"
+description: "Strict PHPStan rules in sets you include one by one, and a composer phpstan command running them on a strict shared configuration"
+website: "https://github.com/bluenostrum/plugin-phpstan"
+public_url: "https://github.com/bluenostrum/plugin-phpstan"
+website_status: "unknown"
+website_status_code: 0
+website_checked_at: null
+website_error: ""
+repository: "https://github.com/bluenostrum/plugin-phpstan"
+packagist: "https://packagist.org/packages/bluenostrum/plugin-phpstan"
+stars: 0
+repo_updated_at: "2026-12-17T13:47:48Z"
+metadata_updated_at: "2026-12-19T05:08:48Z"
+quality_tags: []
+source: "packagist-search"
+notes: "Review category and description before promoting through a normal catalog pull request."
+review_status: "pending"
+review_notes: "Requires editorial relevance, category, and maintenance review."
+discovered_at: "2026-12-19T05:08:48Z"
+last_reviewed_at: null
+last_discovered_at: "2026-12-19T05:08:48Z"
+discovery_queries:
+  - "packagist:phpstan extension"

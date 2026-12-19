@@ -20,16 +20,16 @@ website_status_code: 200
 website_checked_at: "2026-12-18T21:57:26Z"
 website_error: ""
 repository: "https://github.com/ecsphp/ecs"
-latest_release_name: "ECS 13.3.26"
-latest_release_tag: "13.3.26"
-latest_release_url: "https://github.com/ecsphp/ecs/releases/tag/13.3.26"
-latest_release_published_at: "2026-12-11T20:52:35Z"
-latest_release_checked_at: "2026-12-17T22:02:32Z"
+latest_release_name: "ECS 13.3.27"
+latest_release_tag: "13.3.27"
+latest_release_url: "https://github.com/ecsphp/ecs/releases/tag/13.3.27"
+latest_release_published_at: "2026-12-18T13:22:40Z"
+latest_release_checked_at: "2026-12-19T05:08:49Z"
 packagist: null
 packagist_checked_at: "2026-12-18T21:57:26Z"
 stars: 1643
-repo_updated_at: "2026-12-11T22:36:13Z"
-metadata_updated_at: "2026-12-17T22:02:32Z"
+repo_updated_at: "2026-12-18T13:22:20Z"
+metadata_updated_at: "2026-12-19T05:08:49Z"
 quality_tags:
   - "php"
 source: "README.md"
