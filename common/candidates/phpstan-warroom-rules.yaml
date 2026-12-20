@@ -12,8 +12,8 @@ website_error: ""
 repository: "https://github.com/script-development/phpstan-warroom-rules"
 packagist: "https://packagist.org/packages/script-development/phpstan-warroom-rules"
 stars: 0
-repo_updated_at: "2026-12-17T12:24:43Z"
-metadata_updated_at: "2026-12-19T05:08:48Z"
+repo_updated_at: "2026-12-19T19:05:06Z"
+metadata_updated_at: "2026-12-20T12:11:47Z"
 quality_tags:
   - "php"
   - "phpstan"
@@ -24,6 +24,6 @@ review_status: "pending"
 review_notes: "Requires editorial relevance, category, and maintenance review."
 discovered_at: "2026-08-17T12:26:58Z"
 last_reviewed_at: null
-last_discovered_at: "2026-12-19T05:08:48Z"
+last_discovered_at: "2026-12-20T12:11:47Z"
 discovery_queries:
   - "packagist:phpstan extension"

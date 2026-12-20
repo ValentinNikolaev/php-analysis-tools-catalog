@@ -12,8 +12,8 @@ website_error: ""
 repository: "https://github.com/ConductionNL/.github"
 packagist: "https://packagist.org/packages/conduction/hydra-gates"
 stars: 2
-repo_updated_at: "2026-12-19T03:34:12Z"
-metadata_updated_at: "2026-12-19T05:08:48Z"
+repo_updated_at: "2026-12-20T11:57:19Z"
+metadata_updated_at: "2026-12-20T12:11:47Z"
 quality_tags: []
 source: "packagist-search"
 notes: "Review category and description before promoting through a normal catalog pull request."
@@ -21,6 +21,6 @@ review_status: "pending"
 review_notes: "Requires editorial relevance, category, and maintenance review."
 discovered_at: "2026-08-24T00:27:57Z"
 last_reviewed_at: null
-last_discovered_at: "2026-12-19T05:08:48Z"
+last_discovered_at: "2026-12-20T12:11:47Z"
 discovery_queries:
   - "packagist:static analysis"
