@@ -15,19 +15,19 @@ website: "https://github.com/kucherenko/jscpd"
 public_url: "https://github.com/kucherenko/jscpd"
 website_status: "available"
 website_status_code: 200
-website_checked_at: "2026-12-20T17:19:08Z"
+website_checked_at: "2026-12-21T15:14:51Z"
 website_error: ""
 repository: "https://github.com/kucherenko/jscpd"
 latest_release_name: "Release v5.4.4"
 latest_release_tag: "v5.4.4"
 latest_release_url: "https://github.com/kucherenko/jscpd/releases/tag/v5.4.4"
 latest_release_published_at: "2026-12-17T17:17:30Z"
-latest_release_checked_at: "2026-12-20T12:11:48Z"
+latest_release_checked_at: "2026-12-21T15:14:51Z"
 packagist: null
-packagist_checked_at: "2026-12-20T17:19:08Z"
-stars: 6720
+packagist_checked_at: "2026-12-21T15:14:51Z"
+stars: 6727
 repo_updated_at: "2026-12-18T07:30:41Z"
-metadata_updated_at: "2026-12-20T12:11:48Z"
+metadata_updated_at: "2026-12-21T15:14:51Z"
 quality_tags:
   - "code-quality"
   - "static-analysis"

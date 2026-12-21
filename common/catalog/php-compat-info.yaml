@@ -15,21 +15,21 @@ website: "https://llaville.github.io/php-compatinfo/7.2/"
 public_url: "https://llaville.github.io/php-compatinfo/7.2/"
 website_status: "available"
 website_status_code: 200
-website_checked_at: "2026-12-20T17:19:08Z"
+website_checked_at: "2026-12-21T15:14:51Z"
 website_error: ""
 repository: "https://github.com/llaville/php-compatinfo"
 latest_release_name: "7.2.9"
 latest_release_tag: "7.2.9"
 latest_release_url: "https://github.com/llaville/php-compatinfo/releases/tag/7.2.9"
 latest_release_published_at: "2026-12-19T09:17:45Z"
-latest_release_checked_at: "2026-12-20T12:11:48Z"
+latest_release_checked_at: "2026-12-21T15:14:51Z"
 packagist: null
 latest_version: ""
 latest_version_released_at: null
-packagist_checked_at: "2026-12-20T17:19:08Z"
+packagist_checked_at: "2026-12-21T15:14:51Z"
 stars: 382
-repo_updated_at: "2026-12-19T09:22:51Z"
-metadata_updated_at: "2026-12-20T12:11:48Z"
+repo_updated_at: "2026-12-21T07:05:09Z"
+metadata_updated_at: "2026-12-21T15:14:51Z"
 quality_tags:
   - "php"
 source: "https://github.com/exakat/php-static-analysis-tools"

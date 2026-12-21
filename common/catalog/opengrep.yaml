@@ -16,21 +16,21 @@ website: "https://github.com/opengrep/opengrep"
 public_url: "https://github.com/opengrep/opengrep"
 website_status: "available"
 website_status_code: 200
-website_checked_at: "2026-12-20T17:19:08Z"
+website_checked_at: "2026-12-21T15:14:51Z"
 website_error: ""
 repository: "https://github.com/opengrep/opengrep"
 latest_release_name: "Opengrep 2.2.0"
 latest_release_tag: "v2.2.0"
 latest_release_url: "https://github.com/opengrep/opengrep/releases/tag/v2.2.0"
 latest_release_published_at: "2026-12-16T14:34:39Z"
-latest_release_checked_at: "2026-12-20T12:11:48Z"
+latest_release_checked_at: "2026-12-21T15:14:51Z"
 packagist: null
 latest_version: ""
 latest_version_released_at: null
-packagist_checked_at: "2026-12-20T17:19:08Z"
-stars: 3534
+packagist_checked_at: "2026-12-21T15:14:51Z"
+stars: 3535
 repo_updated_at: "2026-12-18T20:28:24Z"
-metadata_updated_at: "2026-12-20T12:11:48Z"
+metadata_updated_at: "2026-12-21T15:14:51Z"
 quality_tags: []
 source: "https://github.com/exakat/php-static-analysis-tools"
 notes: "Imported from Exakat's PHP static-analysis tools catalog after active-project verification."

@@ -12,8 +12,8 @@ website_error: ""
 repository: "https://github.com/igor-php/igor-php"
 packagist: null
 stars: 147
-repo_updated_at: "2026-12-18T18:27:01Z"
-metadata_updated_at: "2026-12-20T12:11:47Z"
+repo_updated_at: "2026-12-21T14:43:59Z"
+metadata_updated_at: "2026-12-21T15:14:51Z"
 quality_tags:
   - "linter"
   - "php"
@@ -24,6 +24,6 @@ review_status: "pending"
 review_notes: "Requires editorial relevance, category, and maintenance review."
 discovered_at: "2026-08-10T18:33:41Z"
 last_reviewed_at: null
-last_discovered_at: "2026-12-20T12:11:47Z"
+last_discovered_at: "2026-12-21T15:14:51Z"
 discovery_queries:
   - "topic:php topic:static-analysis stars:>20"

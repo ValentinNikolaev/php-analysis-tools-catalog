@@ -12,8 +12,8 @@ website_error: ""
 repository: "https://github.com/patchlevel/event-sourcing-psalm-plugin"
 packagist: "https://packagist.org/packages/patchlevel/event-sourcing-psalm-plugin"
 stars: 5
-repo_updated_at: "2026-12-19T08:35:55Z"
-metadata_updated_at: "2026-12-20T12:11:47Z"
+repo_updated_at: "2026-12-21T08:42:59Z"
+metadata_updated_at: "2026-12-21T15:14:51Z"
 quality_tags: []
 source: "packagist-search"
 notes: "Review category and description before promoting through a normal catalog pull request."
@@ -21,6 +21,6 @@ review_status: "pending"
 review_notes: "Requires editorial relevance, category, and maintenance review."
 discovered_at: "2026-12-16T21:02:24Z"
 last_reviewed_at: null
-last_discovered_at: "2026-12-20T12:11:47Z"
+last_discovered_at: "2026-12-21T15:14:51Z"
 discovery_queries:
   - "packagist:static analysis"
