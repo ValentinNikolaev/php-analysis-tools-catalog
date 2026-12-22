@@ -24,14 +24,14 @@ latest_release_name: "v0.45.0"
 latest_release_tag: "v0.45.0"
 latest_release_url: "https://github.com/ast-metrics/ast-metrics/releases/tag/v0.45.0"
 latest_release_published_at: "2026-12-16T11:37:26Z"
-latest_release_checked_at: "2026-12-21T15:14:51Z"
+latest_release_checked_at: "2026-12-22T23:03:56Z"
 packagist: null
 latest_version: ""
 latest_version_released_at: null
 packagist_checked_at: "2026-12-22T13:57:47Z"
 stars: 183
 repo_updated_at: "2026-12-17T09:33:13Z"
-metadata_updated_at: "2026-12-21T15:14:51Z"
+metadata_updated_at: "2026-12-22T23:03:56Z"
 quality_tags:
   - "code-quality"
   - "php"

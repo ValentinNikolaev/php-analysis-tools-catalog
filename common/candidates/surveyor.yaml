@@ -12,8 +12,8 @@ website_error: ""
 repository: "https://github.com/laravel/surveyor"
 packagist: "https://packagist.org/packages/laravel/surveyor"
 stars: 96
-repo_updated_at: "2026-12-18T01:31:19Z"
-metadata_updated_at: "2026-12-21T15:14:51Z"
+repo_updated_at: "2026-12-22T22:57:50Z"
+metadata_updated_at: "2026-12-22T23:03:55Z"
 quality_tags: []
 source: "packagist-search"
 notes: "Review category and description before promoting through a normal catalog pull request."
@@ -21,6 +21,6 @@ review_status: "pending"
 review_notes: "Requires editorial relevance, category, and maintenance review."
 discovered_at: "2026-08-21T18:26:53Z"
 last_reviewed_at: null
-last_discovered_at: "2026-12-21T15:14:51Z"
+last_discovered_at: "2026-12-22T23:03:55Z"
 discovery_queries:
   - "packagist:static analysis"

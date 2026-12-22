@@ -25,14 +25,14 @@ latest_release_name: "PHP-Parser 5.10.0"
 latest_release_tag: "v5.10.0"
 latest_release_url: "https://github.com/nikic/PHP-Parser/releases/tag/v5.10.0"
 latest_release_published_at: "2026-11-28T17:49:19Z"
-latest_release_checked_at: "2026-12-21T15:14:51Z"
+latest_release_checked_at: "2026-12-22T23:03:56Z"
 packagist: "https://packagist.org/packages/nikic/php-parser"
 latest_version: "v5.10.0"
 latest_version_released_at: "2026-11-28T17:47:43+00:00"
 packagist_checked_at: "2026-12-22T13:57:47Z"
-stars: 17475
+stars: 17474
 repo_updated_at: "2026-12-13T20:41:37Z"
-metadata_updated_at: "2026-12-21T15:14:51Z"
+metadata_updated_at: "2026-12-22T23:03:56Z"
 quality_tags:
   - "php"
   - "static-analysis"
