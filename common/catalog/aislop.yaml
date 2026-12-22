@@ -17,7 +17,7 @@ website: "https://scanaislop.com"
 public_url: "https://scanaislop.com"
 website_status: "available"
 website_status_code: 200
-website_checked_at: "2026-12-21T15:14:51Z"
+website_checked_at: "2026-12-22T13:57:47Z"
 website_error: ""
 repository: "https://github.com/scanaislop/aislop"
 latest_release_name: "aislop 0.25.1"
@@ -28,7 +28,7 @@ latest_release_checked_at: "2026-12-21T15:14:51Z"
 packagist: null
 latest_version: ""
 latest_version_released_at: null
-packagist_checked_at: "2026-12-21T15:14:51Z"
+packagist_checked_at: "2026-12-22T13:57:47Z"
 stars: 833
 repo_updated_at: "2026-12-20T10:34:40Z"
 metadata_updated_at: "2026-12-21T15:14:51Z"
