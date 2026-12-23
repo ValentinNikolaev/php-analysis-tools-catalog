@@ -1,9 +1,9 @@
 {
-  "as_of": "2026-12-22T23:03:55Z",
+  "as_of": "2026-12-23T05:58:12Z",
   "attribution": "PHP Analysis Tools Catalog by Valentin Nikolaev and contributors",
   "data_license": "https://creativecommons.org/licenses/by/4.0/",
   "schema_version": 1,
-  "source_commit": "36e879918f0418c6459f496518bfd5b1ca040b91",
+  "source_commit": "0a0ac6074720c4896c8c8f9f11a49789ddced9f2",
   "source_repository": "https://github.com/ValentinNikolaev/php-analysis-tools-catalog",
   "tool_count": 111,
   "tools": [
@@ -3540,7 +3540,7 @@
       "latest_version": "0.8.0",
       "latest_version_released_at": "2026-04-26T05:54:56+00:00",
       "license": "Apache-2.0",
-      "lifecycle": "Active",
+      "lifecycle": "Quiet",
       "metadata_updated_at": "2026-12-22T23:03:56Z",
       "name": "PHPDoctor",
       "notes": "Imported from Exakat's PHP static-analysis tools catalog after active-project verification.",
