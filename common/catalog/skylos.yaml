@@ -18,7 +18,7 @@ website: "https://skylos.dev/"
 public_url: "https://skylos.dev/"
 website_status: "available"
 website_status_code: 200
-website_checked_at: "2026-12-22T13:57:47Z"
+website_checked_at: "2026-12-23T13:45:28Z"
 website_error: ""
 repository: "https://github.com/duriantaco/skylos"
 latest_release_name: "v5.13.0"
@@ -29,7 +29,7 @@ latest_release_checked_at: "2026-12-22T23:03:56Z"
 packagist: null
 latest_version: ""
 latest_version_released_at: null
-packagist_checked_at: "2026-12-22T13:57:47Z"
+packagist_checked_at: "2026-12-23T13:45:28Z"
 stars: 967
 repo_updated_at: "2026-12-22T09:34:31Z"
 metadata_updated_at: "2026-12-22T23:03:56Z"

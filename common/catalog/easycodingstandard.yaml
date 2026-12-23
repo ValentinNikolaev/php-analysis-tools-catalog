@@ -17,7 +17,7 @@ website: "https://github.com/Symplify/EasyCodingStandard"
 public_url: "https://github.com/Symplify/EasyCodingStandard"
 website_status: "available"
 website_status_code: 200
-website_checked_at: "2026-12-22T13:57:47Z"
+website_checked_at: "2026-12-23T13:45:28Z"
 website_error: ""
 repository: "https://github.com/ecsphp/ecs"
 latest_release_name: "ECS 13.3.28"
@@ -26,7 +26,7 @@ latest_release_url: "https://github.com/ecsphp/ecs/releases/tag/13.3.28"
 latest_release_published_at: "2026-12-22T15:08:56Z"
 latest_release_checked_at: "2026-12-22T23:03:56Z"
 packagist: null
-packagist_checked_at: "2026-12-22T13:57:47Z"
+packagist_checked_at: "2026-12-23T13:45:28Z"
 stars: 1643
 repo_updated_at: "2026-12-22T15:08:56Z"
 metadata_updated_at: "2026-12-22T23:03:56Z"
