@@ -12,8 +12,8 @@ website_error: ""
 repository: "https://github.com/psalm/psalm-plugin-wordpress"
 packagist: "https://packagist.org/packages/humanmade/psalm-plugin-wordpress"
 stars: 84
-repo_updated_at: "2026-11-19T11:47:16Z"
-metadata_updated_at: "2026-12-22T23:03:55Z"
+repo_updated_at: "2026-12-23T15:03:52Z"
+metadata_updated_at: "2026-12-24T06:00:44Z"
 quality_tags: []
 source: "packagist-search"
 notes: "Review category and description before promoting through a normal catalog pull request."
@@ -21,6 +21,6 @@ review_status: "pending"
 review_notes: "Requires editorial relevance, category, and maintenance review."
 discovered_at: "2026-08-22T18:25:48Z"
 last_reviewed_at: null
-last_discovered_at: "2026-12-22T23:03:55Z"
+last_discovered_at: "2026-12-24T06:00:44Z"
 discovery_queries:
   - "packagist:static analysis"

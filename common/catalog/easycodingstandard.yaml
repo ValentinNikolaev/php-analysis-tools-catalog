@@ -24,12 +24,12 @@ latest_release_name: "ECS 13.3.28"
 latest_release_tag: "13.3.28"
 latest_release_url: "https://github.com/ecsphp/ecs/releases/tag/13.3.28"
 latest_release_published_at: "2026-12-22T15:08:56Z"
-latest_release_checked_at: "2026-12-22T23:03:56Z"
+latest_release_checked_at: "2026-12-24T06:00:45Z"
 packagist: null
 packagist_checked_at: "2026-12-23T13:45:28Z"
 stars: 1643
-repo_updated_at: "2026-12-22T15:08:56Z"
-metadata_updated_at: "2026-12-22T23:03:56Z"
+repo_updated_at: "2026-12-23T17:32:19Z"
+metadata_updated_at: "2026-12-24T06:00:45Z"
 quality_tags:
   - "php"
 source: "README.md"

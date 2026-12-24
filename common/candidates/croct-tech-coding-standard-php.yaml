@@ -1,0 +1,27 @@
+slug: "croct-tech-coding-standard-php"
+name: "coding-standard-php"
+category: "Coding standards"
+artifact_type: "analyzer"
+description: "The coding-standard for PHP projects."
+website: "https://github.com/croct-tech/coding-standard-php"
+public_url: "https://github.com/croct-tech/coding-standard-php"
+website_status: "unknown"
+website_status_code: 0
+website_checked_at: null
+website_error: ""
+repository: "https://github.com/croct-tech/coding-standard-php"
+packagist: "https://packagist.org/packages/croct/coding-standard"
+stars: 3
+repo_updated_at: "2026-12-16T13:03:34Z"
+metadata_updated_at: "2026-12-24T06:00:44Z"
+quality_tags:
+  - "php"
+source: "packagist-search"
+notes: "Review category and description before promoting through a normal catalog pull request."
+review_status: "pending"
+review_notes: "Requires editorial relevance, category, and maintenance review."
+discovered_at: "2026-12-24T06:00:44Z"
+last_reviewed_at: null
+last_discovered_at: "2026-12-24T06:00:44Z"
+discovery_queries:
+  - "packagist:phpcs standard"

@@ -24,14 +24,14 @@ latest_release_name: "aislop 0.25.1"
 latest_release_tag: "v0.25.1"
 latest_release_url: "https://github.com/scanaislop/aislop/releases/tag/v0.25.1"
 latest_release_published_at: "2026-12-19T16:32:39Z"
-latest_release_checked_at: "2026-12-22T23:03:56Z"
+latest_release_checked_at: "2026-12-24T06:00:45Z"
 packagist: null
 latest_version: ""
 latest_version_released_at: null
 packagist_checked_at: "2026-12-23T13:45:28Z"
-stars: 836
-repo_updated_at: "2026-12-22T13:29:22Z"
-metadata_updated_at: "2026-12-22T23:03:56Z"
+stars: 837
+repo_updated_at: "2026-12-23T21:40:38Z"
+metadata_updated_at: "2026-12-24T06:00:45Z"
 quality_tags:
   - "code-quality"
   - "php"

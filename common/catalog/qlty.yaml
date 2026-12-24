@@ -39,12 +39,12 @@ latest_release_name: "Release v0.682.1"
 latest_release_tag: "v0.682.1"
 latest_release_url: "https://github.com/qltysh/qlty/releases/tag/v0.682.1"
 latest_release_published_at: "2026-12-18T18:02:46Z"
-latest_release_checked_at: "2026-12-22T23:03:56Z"
+latest_release_checked_at: "2026-12-24T06:00:45Z"
 packagist: null
 packagist_checked_at: "2026-12-23T13:45:28Z"
 stars: 3254
-repo_updated_at: "2026-12-22T20:30:45Z"
-metadata_updated_at: "2026-12-22T23:03:56Z"
+repo_updated_at: "2026-12-23T19:16:15Z"
+metadata_updated_at: "2026-12-24T06:00:45Z"
 quality_tags:
   - "code-quality"
   - "php"

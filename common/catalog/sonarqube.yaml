@@ -27,12 +27,12 @@ latest_release_name: "4.3.0.27406"
 latest_release_tag: "4.3.0.27406"
 latest_release_url: "https://github.com/SonarSource/sonar-php/releases/tag/4.3.0.27406"
 latest_release_published_at: "2026-11-27T09:48:39Z"
-latest_release_checked_at: "2026-12-22T23:03:56Z"
+latest_release_checked_at: "2026-12-24T06:00:45Z"
 packagist: null
 packagist_checked_at: "2026-12-23T13:45:28Z"
 stars: 432
-repo_updated_at: "2026-12-22T17:03:43Z"
-metadata_updated_at: "2026-12-22T23:03:56Z"
+repo_updated_at: "2026-12-24T05:11:17Z"
+metadata_updated_at: "2026-12-24T06:00:45Z"
 quality_tags:
   - "code-quality"
   - "php"
