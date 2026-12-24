@@ -16,7 +16,7 @@ website: "https://hub.docker.com/r/jakzal/phpqa/"
 public_url: "https://hub.docker.com/r/jakzal/phpqa/"
 website_status: "available"
 website_status_code: 200
-website_checked_at: "2026-12-23T13:45:28Z"
+website_checked_at: "2026-12-24T13:50:12Z"
 website_error: ""
 repository: "https://github.com/jakzal/phpqa"
 latest_release_name: "1.128.2"
@@ -27,7 +27,7 @@ latest_release_checked_at: "2026-12-24T06:00:45Z"
 packagist: null
 latest_version: ""
 latest_version_released_at: null
-packagist_checked_at: "2026-12-23T13:45:28Z"
+packagist_checked_at: "2026-12-24T13:50:12Z"
 stars: 1322
 repo_updated_at: "2026-12-21T10:07:14Z"
 metadata_updated_at: "2026-12-24T06:00:45Z"
