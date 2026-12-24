@@ -3,8 +3,8 @@
     "catalog.json",
     "catalog.csv"
   ],
-  "as_of": "2026-12-24T13:50:11Z",
+  "as_of": "2026-12-24T22:51:45Z",
   "record_count": 111,
   "schema_version": 1,
-  "source_commit": "a4837cc8f991c2d89b7b954575388bb6c44297f2"
+  "source_commit": "01bbe0cffaf52ef2287cd332808d07533c274946"
 }
