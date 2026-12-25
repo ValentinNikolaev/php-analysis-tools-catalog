@@ -32,19 +32,19 @@ website: "https://qlty.sh/"
 public_url: "https://qlty.sh/"
 website_status: "available"
 website_status_code: 200
-website_checked_at: "2026-12-24T13:50:12Z"
+website_checked_at: "2026-12-25T13:43:31Z"
 website_error: ""
 repository: "https://github.com/qltysh/qlty"
 latest_release_name: "Release v0.682.1"
 latest_release_tag: "v0.682.1"
 latest_release_url: "https://github.com/qltysh/qlty/releases/tag/v0.682.1"
 latest_release_published_at: "2026-12-18T18:02:46Z"
-latest_release_checked_at: "2026-12-24T06:00:45Z"
+latest_release_checked_at: "2026-12-25T13:43:31Z"
 packagist: null
-packagist_checked_at: "2026-12-24T13:50:12Z"
-stars: 3254
+packagist_checked_at: "2026-12-25T13:43:31Z"
+stars: 3253
 repo_updated_at: "2026-12-23T19:16:15Z"
-metadata_updated_at: "2026-12-24T06:00:45Z"
+metadata_updated_at: "2026-12-25T13:43:31Z"
 quality_tags:
   - "code-quality"
   - "php"
