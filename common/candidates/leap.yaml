@@ -3,8 +3,8 @@ name: "leap"
 category: "Fixers"
 artifact_type: "fixer"
 description: "Rector-based toolkit that automates upgrading Yii2 applications, with PHPStan rules that report the rest."
-website: "https://github.com/yii2-extensions/leap"
-public_url: "https://github.com/yii2-extensions/leap"
+website: "https://yii2-framework.github.io/docs/extensions/leap/"
+public_url: "https://yii2-framework.github.io/docs/extensions/leap/"
 website_status: "unknown"
 website_status_code: 0
 website_checked_at: null
@@ -12,15 +12,18 @@ website_error: ""
 repository: "https://github.com/yii2-extensions/leap"
 packagist: "https://packagist.org/packages/yii2-extensions/leap"
 stars: 1
-repo_updated_at: "2026-12-22T14:43:27Z"
-metadata_updated_at: "2026-12-25T13:43:29Z"
-quality_tags: []
+repo_updated_at: "2026-12-25T23:03:31Z"
+metadata_updated_at: "2026-12-26T21:47:26Z"
+quality_tags:
+  - "php"
+  - "phpstan"
+  - "rector"
 source: "packagist-search"
 notes: "Review category and description before promoting through a normal catalog pull request."
 review_status: "pending"
 review_notes: "Requires editorial relevance, category, and maintenance review."
 discovered_at: "2026-12-22T00:32:26Z"
 last_reviewed_at: null
-last_discovered_at: "2026-12-25T13:43:29Z"
+last_discovered_at: "2026-12-26T21:47:26Z"
 discovery_queries:
   - "packagist:rector rules"
