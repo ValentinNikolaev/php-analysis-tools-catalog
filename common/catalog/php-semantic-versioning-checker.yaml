@@ -22,14 +22,14 @@ website_status_code: 200
 website_checked_at: "2026-12-27T13:13:33Z"
 website_error: ""
 repository: "https://github.com/tomzx/php-semver-checker"
-latest_release_checked_at: "2026-12-26T21:47:27Z"
+latest_release_checked_at: "2026-12-27T22:14:37Z"
 packagist: "https://packagist.org/packages/tomzx/php-semver-checker"
 latest_version: "v0.21.0"
 latest_version_released_at: "2026-12-26T23:23:39+00:00"
 packagist_checked_at: "2026-12-27T13:13:33Z"
 stars: 438
-repo_updated_at: "2026-12-26T18:41:46Z"
-metadata_updated_at: "2026-12-26T21:47:27Z"
+repo_updated_at: "2026-12-26T23:35:49Z"
+metadata_updated_at: "2026-12-27T22:14:37Z"
 quality_tags:
   - "php"
 source: "README.md"

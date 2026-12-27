@@ -25,14 +25,14 @@ latest_release_name: "2.4.1"
 latest_release_tag: "2.4.1"
 latest_release_url: "https://github.com/phpstan/phpstan/releases/tag/2.4.1"
 latest_release_published_at: "2026-12-21T22:43:07Z"
-latest_release_checked_at: "2026-12-26T21:47:27Z"
+latest_release_checked_at: "2026-12-27T22:14:37Z"
 packagist: "https://packagist.org/packages/phpstan/phpstan"
 latest_version: "2.4.1"
 latest_version_released_at: "2026-12-21T22:18:31+00:00"
 packagist_checked_at: "2026-12-27T13:13:33Z"
-stars: 14186
-repo_updated_at: "2026-12-26T17:48:31Z"
-metadata_updated_at: "2026-12-26T21:47:27Z"
+stars: 14189
+repo_updated_at: "2026-12-27T19:54:08Z"
+metadata_updated_at: "2026-12-27T22:14:37Z"
 quality_tags:
   - "php"
   - "phpstan"

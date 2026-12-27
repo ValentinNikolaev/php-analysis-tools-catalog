@@ -25,12 +25,12 @@ latest_release_name: "HHVM-3.15.0"
 latest_release_tag: "HHVM-3.15.0"
 latest_release_url: "https://github.com/meta/hhvm/releases/tag/HHVM-3.15.0"
 latest_release_published_at: "2016-09-28T21:01:13Z"
-latest_release_checked_at: "2026-12-26T21:47:27Z"
+latest_release_checked_at: "2026-12-27T22:14:37Z"
 packagist: null
 packagist_checked_at: "2026-12-27T13:13:33Z"
-stars: 18703
-repo_updated_at: "2026-12-26T20:23:44Z"
-metadata_updated_at: "2026-12-26T21:47:27Z"
+stars: 18701
+repo_updated_at: "2026-12-27T01:48:30Z"
+metadata_updated_at: "2026-12-27T22:14:37Z"
 quality_tags:
   - "historical-analysis-only"
   - "php"

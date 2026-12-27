@@ -25,14 +25,14 @@ latest_release_name: "v5.13.0"
 latest_release_tag: "v5.13.0"
 latest_release_url: "https://github.com/duriantaco/skylos/releases/tag/v5.13.0"
 latest_release_published_at: "2026-12-18T08:04:14Z"
-latest_release_checked_at: "2026-12-26T21:47:27Z"
+latest_release_checked_at: "2026-12-27T22:14:37Z"
 packagist: null
 latest_version: ""
 latest_version_released_at: null
 packagist_checked_at: "2026-12-27T13:13:33Z"
-stars: 972
-repo_updated_at: "2026-12-26T16:48:32Z"
-metadata_updated_at: "2026-12-26T21:47:27Z"
+stars: 976
+repo_updated_at: "2026-12-27T14:07:12Z"
+metadata_updated_at: "2026-12-27T22:14:37Z"
 quality_tags:
   - "code-quality"
   - "php"
