@@ -1,0 +1,26 @@
+slug: "ratify-plugins"
+name: "ratify-plugins"
+category: "Fixers"
+artifact_type: "fixer"
+description: "Plugins for the ratify verification framework"
+website: "https://github.com/zero-to-prod/ratify-plugins"
+public_url: "https://github.com/zero-to-prod/ratify-plugins"
+website_status: "unknown"
+website_status_code: 0
+website_checked_at: null
+website_error: ""
+repository: "https://github.com/zero-to-prod/ratify-plugins"
+packagist: "https://packagist.org/packages/zero-to-prod/ratify-plugins"
+stars: 0
+repo_updated_at: "2026-12-27T12:44:46Z"
+metadata_updated_at: "2026-12-27T13:13:33Z"
+quality_tags: []
+source: "packagist-search"
+notes: "Review category and description before promoting through a normal catalog pull request."
+review_status: "pending"
+review_notes: "Requires editorial relevance, category, and maintenance review."
+discovered_at: "2026-12-27T13:13:33Z"
+last_reviewed_at: null
+last_discovered_at: "2026-12-27T13:13:33Z"
+discovery_queries:
+  - "packagist:rector rules"
