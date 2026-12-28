@@ -1,0 +1,26 @@
+slug: "rector-replace-call-user-func-with-literal-callee-by-direct-call"
+name: "rector-replace-call-user-func-with-literal-callee-by-direct-call"
+category: "Fixers"
+artifact_type: "fixer"
+description: "A Rector rule that replaces call_user_func() and call_user_func_array() with a direct call when the callee is a literal naming a function or static method."
+website: "https://github.com/ianflanagan1/rector-replace-call-user-func-with-literal-callee-by-direct-call"
+public_url: "https://github.com/ianflanagan1/rector-replace-call-user-func-with-literal-callee-by-direct-call"
+website_status: "unknown"
+website_status_code: 0
+website_checked_at: null
+website_error: ""
+repository: "https://github.com/ianflanagan1/rector-replace-call-user-func-with-literal-callee-by-direct-call"
+packagist: "https://packagist.org/packages/ianflanagan1/rector-replace-call-user-func-with-literal-callee-by-direct-call"
+stars: 0
+repo_updated_at: "2026-12-28T08:36:24Z"
+metadata_updated_at: "2026-12-28T22:25:26Z"
+quality_tags: []
+source: "packagist-search"
+notes: "Review category and description before promoting through a normal catalog pull request."
+review_status: "pending"
+review_notes: "Requires editorial relevance, category, and maintenance review."
+discovered_at: "2026-12-28T22:25:26Z"
+last_reviewed_at: null
+last_discovered_at: "2026-12-28T22:25:26Z"
+discovery_queries:
+  - "packagist:rector rules"

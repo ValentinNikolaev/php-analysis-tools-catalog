@@ -18,21 +18,21 @@ website: "https://skylos.dev/"
 public_url: "https://skylos.dev/"
 website_status: "available"
 website_status_code: 200
-website_checked_at: "2026-12-27T13:13:33Z"
+website_checked_at: "2026-12-28T22:25:26Z"
 website_error: ""
 repository: "https://github.com/duriantaco/skylos"
 latest_release_name: "v5.13.0"
 latest_release_tag: "v5.13.0"
 latest_release_url: "https://github.com/duriantaco/skylos/releases/tag/v5.13.0"
 latest_release_published_at: "2026-12-18T08:04:14Z"
-latest_release_checked_at: "2026-12-27T22:14:37Z"
+latest_release_checked_at: "2026-12-28T22:25:26Z"
 packagist: null
 latest_version: ""
 latest_version_released_at: null
-packagist_checked_at: "2026-12-27T13:13:33Z"
-stars: 976
-repo_updated_at: "2026-12-27T14:07:12Z"
-metadata_updated_at: "2026-12-27T22:14:37Z"
+packagist_checked_at: "2026-12-28T22:25:26Z"
+stars: 979
+repo_updated_at: "2026-12-28T17:13:29Z"
+metadata_updated_at: "2026-12-28T22:25:26Z"
 quality_tags:
   - "code-quality"
   - "php"

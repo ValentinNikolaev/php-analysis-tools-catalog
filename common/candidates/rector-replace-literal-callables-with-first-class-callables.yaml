@@ -1,0 +1,26 @@
+slug: "rector-replace-literal-callables-with-first-class-callables"
+name: "rector-replace-literal-callables-with-first-class-callables"
+category: "Fixers"
+artifact_type: "fixer"
+description: "A Rector rule that replaces a string or array literal naming a function or static method, passed to a callable parameter of a PHP built-in, with a fully qualified first-class callable."
+website: "https://github.com/ianflanagan1/rector-replace-literal-callables-with-first-class-callables"
+public_url: "https://github.com/ianflanagan1/rector-replace-literal-callables-with-first-class-callables"
+website_status: "unknown"
+website_status_code: 0
+website_checked_at: null
+website_error: ""
+repository: "https://github.com/ianflanagan1/rector-replace-literal-callables-with-first-class-callables"
+packagist: "https://packagist.org/packages/ianflanagan1/rector-replace-literal-callables-with-first-class-callables"
+stars: 0
+repo_updated_at: "2026-12-28T08:38:12Z"
+metadata_updated_at: "2026-12-28T22:25:26Z"
+quality_tags: []
+source: "packagist-search"
+notes: "Review category and description before promoting through a normal catalog pull request."
+review_status: "pending"
+review_notes: "Requires editorial relevance, category, and maintenance review."
+discovered_at: "2026-12-28T22:25:26Z"
+last_reviewed_at: null
+last_discovered_at: "2026-12-28T22:25:26Z"
+discovery_queries:
+  - "packagist:rector rules"

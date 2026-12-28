@@ -12,8 +12,8 @@ website_error: ""
 repository: "https://github.com/nowo-tech/PhpStanFrankenPhp"
 packagist: "https://packagist.org/packages/nowo-tech/phpstan-frankenphp"
 stars: 0
-repo_updated_at: "2026-12-21T08:32:28Z"
-metadata_updated_at: "2026-12-27T22:14:35Z"
+repo_updated_at: "2026-12-28T08:45:49Z"
+metadata_updated_at: "2026-12-28T22:25:26Z"
 quality_tags:
   - "php"
   - "phpstan"
@@ -24,6 +24,6 @@ review_status: "pending"
 review_notes: "Requires editorial relevance, category, and maintenance review."
 discovered_at: "2026-08-24T18:27:08Z"
 last_reviewed_at: null
-last_discovered_at: "2026-12-27T22:14:35Z"
+last_discovered_at: "2026-12-28T22:25:26Z"
 discovery_queries:
   - "packagist:static analysis"

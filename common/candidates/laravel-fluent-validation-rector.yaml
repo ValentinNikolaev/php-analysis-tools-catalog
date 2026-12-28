@@ -13,7 +13,7 @@ repository: "https://github.com/SanderMuller/laravel-fluent-validation-rector"
 packagist: "https://packagist.org/packages/sandermuller/laravel-fluent-validation-rector"
 stars: 6
 repo_updated_at: "2026-12-24T13:27:24Z"
-metadata_updated_at: "2026-12-27T22:14:35Z"
+metadata_updated_at: "2026-12-28T22:25:26Z"
 quality_tags: []
 source: "packagist-search"
 notes: "Review category and description before promoting through a normal catalog pull request."
@@ -21,6 +21,6 @@ review_status: "pending"
 review_notes: "Requires editorial relevance, category, and maintenance review."
 discovered_at: "2026-08-30T12:32:09Z"
 last_reviewed_at: null
-last_discovered_at: "2026-12-27T22:14:35Z"
+last_discovered_at: "2026-12-28T22:25:26Z"
 discovery_queries:
   - "packagist:rector rules"
