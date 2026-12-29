@@ -1,0 +1,26 @@
+slug: "rector-remove-assert-calls-phpstan-proves-true"
+name: "rector-remove-assert-calls-phpstan-proves-true"
+category: "Fixers"
+artifact_type: "fixer"
+description: "A Rector rule that removes an assert() statement whose condition PHPStan already proves true and that does nothing else."
+website: "https://github.com/ianflanagan1/rector-remove-assert-calls-phpstan-proves-true"
+public_url: "https://github.com/ianflanagan1/rector-remove-assert-calls-phpstan-proves-true"
+website_status: "unknown"
+website_status_code: 0
+website_checked_at: null
+website_error: ""
+repository: "https://github.com/ianflanagan1/rector-remove-assert-calls-phpstan-proves-true"
+packagist: "https://packagist.org/packages/ianflanagan1/rector-remove-assert-calls-phpstan-proves-true"
+stars: 0
+repo_updated_at: "2026-12-28T08:27:13Z"
+metadata_updated_at: "2026-12-29T07:02:52Z"
+quality_tags: []
+source: "packagist-search"
+notes: "Review category and description before promoting through a normal catalog pull request."
+review_status: "pending"
+review_notes: "Requires editorial relevance, category, and maintenance review."
+discovered_at: "2026-12-29T07:02:52Z"
+last_reviewed_at: null
+last_discovered_at: "2026-12-29T07:02:52Z"
+discovery_queries:
+  - "packagist:rector rules"

@@ -13,7 +13,7 @@ repository: "https://github.com/mrchetan/PHPStandard"
 packagist: "https://packagist.org/packages/mrchetan/php_standard"
 stars: 6
 repo_updated_at: "2026-02-14T05:50:27Z"
-metadata_updated_at: "2026-12-28T06:26:34Z"
+metadata_updated_at: "2026-12-29T07:02:52Z"
 quality_tags: []
 source: "packagist-search"
 notes: "Review category and description before promoting through a normal catalog pull request."
@@ -21,6 +21,6 @@ review_status: "pending"
 review_notes: "Requires editorial relevance, category, and maintenance review."
 discovered_at: "2026-12-27T05:42:05Z"
 last_reviewed_at: null
-last_discovered_at: "2026-12-28T06:26:34Z"
+last_discovered_at: "2026-12-29T07:02:52Z"
 discovery_queries:
   - "packagist:phpcs standard"
